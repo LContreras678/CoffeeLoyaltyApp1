@@ -1,0 +1,23 @@
+:root{--bg:#FFD580}
+*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+html,body{height:100%;margin:0;background:var(--bg)}
+.container{max-width:420px;margin:4vh auto;padding:20px;background:rgba(255,255,255,0.06);border-radius:12px}
+/* Top-right logout */
+.topbar{display:flex;justify-content:flex-end}
+.logout{background:#8B4513;color:#fff;padding:8px 12px;border-radius:8px;border:0;font-weight:600}
+h1{text-align:center;margin:0 0 16px}
+form{display:flex;flex-direction:column;gap:12px}
+input{padding:12px;border-radius:8px;border:1px solid rgba(0,0,0,0.1)}
+button{padding:12px;border-radius:8px;border:0;background:#8B4513;color:white;font-weight:600}
+.actions{display:flex;gap:8px;flex-direction:column;margin-top:12px}
+#status p{margin:6px 0;font-size:1.1rem}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);align-items:center;justify-content:center}
+.modal-content{background:white;padding:20px;border-radius:10px;text-align:center;position:relative}
+.modal-content img{max-width:240px;width:80%;height:auto}
+.close{position:absolute;right:18px;top:12px;font-size:20px;cursor:pointer}
+@media(min-width:600px){.actions{flex-direction:row}}
+.topbar{margin-bottom:8px}
+
+/* Cup image responsive styling */
+.cup-img{display:block;margin:14px auto 0;max-width:420px;width:90%;height:auto;max-height:360px;object-fit:cover;border-radius:8px;box-shadow:0 6px 14px rgba(0,0,0,0.12)}
+@media(max-width:420px){.cup-img{width:100%;max-width:360px;max-height:220px}}
