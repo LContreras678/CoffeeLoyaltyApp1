@@ -9,5 +9,5 @@ Run steps:
 
 Seeded credentials:
 
-- Email: luicacoustic@gmail.com
-- Password: KeepFort345
+- Email: testmail@testing.com
+- Password: Test123

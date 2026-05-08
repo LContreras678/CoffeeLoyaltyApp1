@@ -11,12 +11,12 @@ public class AppDbContext : DbContext
 
     public void Seed()
     {
-        if (!Users.Any(u => u.Email == "luicacoustic@gmail.com"))
+        if (!Users.Any(u => u.Email == "testmail@testing.com"))
         {
             var user = new User
             {
-                Email = "luicacoustic@gmail.com",
-                PasswordHash = User.HashPassword("KeepFort345"),
+                Email = "testmail@testing.com",
+                PasswordHash = User.HashPassword("Test123"),
                 CoffeesCount = 0,
                 FreeCoffees = 0
             };
